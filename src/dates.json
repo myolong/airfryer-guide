@@ -81,8 +81,8 @@
  },
  "src/sections/appliance-cleaning/guides/dishwasher-smell.html": {
   "published": "2026-11-13",
-  "modified": "2026-11-13",
-  "hash": "9063c2417ddd6c786d4ff27093623e8f"
+  "modified": "2026-11-30",
+  "hash": "eb030434af9d126faf8921ab9faa0dc7"
  },
  "src/sections/appliance-cleaning/guides/dryer-not-drying.html": {
   "published": "2026-11-13",
@@ -91,8 +91,8 @@
  },
  "src/sections/appliance-cleaning/guides/fridge-cleaning.html": {
   "published": "2026-10-30",
-  "modified": "2026-10-30",
-  "hash": "d13728817ece4c62d4ae7ba1955457a8"
+  "modified": "2026-11-30",
+  "hash": "242908673b95b37fcaf60a961b2eb684"
  },
  "src/sections/appliance-cleaning/guides/humidifier.html": {
   "published": "2026-10-30",
@@ -131,8 +131,8 @@
  },
  "src/sections/bills/guides/online-bills.html": {
   "published": "2026-11-02",
-  "modified": "2026-11-07",
-  "hash": "3f79627a2a46152c40ac61367cf5f7a6"
+  "modified": "2026-11-30",
+  "hash": "33e915953969042a25accfa12016f347"
  },
  "src/sections/bills/guides/water-leak.html": {
   "published": "2026-11-02",
@@ -231,8 +231,8 @@
  },
  "src/sections/bulky-waste/guides/clothes-shoes.html": {
   "published": "2026-11-16",
-  "modified": "2026-11-16",
-  "hash": "f5eda40b92ba7fd8d6132396df6aafc1"
+  "modified": "2026-11-30",
+  "hash": "314a44cbb067c840db8c6882a96ee81d"
  },
  "src/sections/bulky-waste/guides/confusing-items.html": {
   "published": "2026-10-30",
@@ -241,8 +241,8 @@
  },
  "src/sections/bulky-waste/guides/free-appliance-pickup.html": {
   "published": "2026-10-30",
-  "modified": "2026-11-07",
-  "hash": "b6feb48af65816c9dba8a20d7a92b592"
+  "modified": "2026-11-30",
+  "hash": "7080ddd80772f0438113451675a01eab"
  },
  "src/sections/bulky-waste/guides/hazardous-items.html": {
   "published": "2026-11-07",
@@ -256,8 +256,8 @@
  },
  "src/sections/bulky-waste/guides/moving-disposal.html": {
   "published": "2026-10-30",
-  "modified": "2026-10-30",
-  "hash": "e68be2db5e67f94919560445d7472381"
+  "modified": "2026-11-30",
+  "hash": "fe3a26584de2f64a233f967952dd0e8b"
  },
  "src/sections/bulky-waste/items.json": {
   "published": "2026-10-30",
@@ -406,13 +406,13 @@
  },
  "src/sections/houseplants/guides/watering-basics.html": {
   "published": "2026-10-30",
-  "modified": "2026-11-07",
-  "hash": "9004e9baa065a7339cb220aaaa5b4dcc"
+  "modified": "2026-11-30",
+  "hash": "16255e67a9ce8f21fc56f9794d0ab082"
  },
  "src/sections/houseplants/guides/winter-care.html": {
   "published": "2026-10-30",
-  "modified": "2026-11-07",
-  "hash": "69f87168c37d68623eca536b4f142e0a"
+  "modified": "2026-11-30",
+  "hash": "4dcd71ed5497af064d8cdebf4fc893fc"
  },
  "src/sections/houseplants/items.json": {
   "published": "2026-10-30",
@@ -576,8 +576,8 @@
  },
  "src/sections/move-in/guides/before-moving.html": {
   "published": "2026-11-10",
-  "modified": "2026-11-10",
-  "hash": "d9307e5bc93b4579d8406656e1c00d6b"
+  "modified": "2026-11-30",
+  "hash": "c56747d6f3733319c1b6de1c30280960"
  },
  "src/sections/move-in/guides/handover.html": {
   "published": "2026-11-10",
@@ -586,8 +586,8 @@
  },
  "src/sections/move-in/guides/moving-day.html": {
   "published": "2026-11-10",
-  "modified": "2026-11-10",
-  "hash": "0d10569c6b13ae7d97329d724719e772"
+  "modified": "2026-11-30",
+  "hash": "d27e02441482b00b684c6b17ce930709"
  },
  "src/sections/move-in/items.json": {
   "published": "2026-11-10",
@@ -816,8 +816,8 @@
  },
  "src/sections/stains/guides/oxygen-bleach.html": {
   "published": "2026-10-30",
-  "modified": "2026-10-30",
-  "hash": "8417c3668a33f9b901fcd9d039e538fa"
+  "modified": "2026-11-30",
+  "hash": "ec9abd913a3b41c00984e14c5c076719"
  },
  "src/sections/stains/guides/sofa-mattress.html": {
   "published": "2026-11-04",
@@ -871,13 +871,13 @@
  },
  "src/sections/winter-home/guides/condensation.html": {
   "published": "2026-11-07",
-  "modified": "2026-11-07",
-  "hash": "2a0b920046507bb37ff1f0c6b74acfbb"
+  "modified": "2026-11-30",
+  "hash": "da8134a3aac2b7765e53d9dc2c64196b"
  },
  "src/sections/winter-home/guides/draft.html": {
   "published": "2026-11-07",
-  "modified": "2026-11-07",
-  "hash": "8e176f81a4efeb91bddf3ab6cd477891"
+  "modified": "2026-11-30",
+  "hash": "d90d3a6bc9efbc9cfc89d8601877b558"
  },
  "src/sections/winter-home/guides/freeze.html": {
   "published": "2026-11-07",
