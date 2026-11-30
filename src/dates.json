@@ -1,8 +1,8 @@
 {
  "src/sections/airfryer/guides/baked-eggs.html": {
   "published": "2026-10-30",
-  "modified": "2026-11-09",
-  "hash": "79414e5d8416e92b6db41349a29f8261"
+  "modified": "2026-11-30",
+  "hash": "a71b3f144290f8419afd671c8d88ffac"
  },
  "src/sections/airfryer/guides/basics-preheat.html": {
   "published": "2026-10-30",
@@ -11,8 +11,8 @@
  },
  "src/sections/airfryer/guides/chicken-wings.html": {
   "published": "2026-10-30",
-  "modified": "2026-11-09",
-  "hash": "41032eb28fabdc06cfb296ce7a8f692a"
+  "modified": "2026-11-30",
+  "hash": "8be0a090949632445c498b5dcf6f5f3b"
  },
  "src/sections/airfryer/guides/cleaning.html": {
   "published": "2026-10-30",
@@ -21,8 +21,8 @@
  },
  "src/sections/airfryer/guides/first-use.html": {
   "published": "2026-10-30",
-  "modified": "2026-11-09",
-  "hash": "d3e6190ea5803e0facf74712b30afd0a"
+  "modified": "2026-11-30",
+  "hash": "3352b129de8a7faf96d711aec727f871"
  },
  "src/sections/airfryer/guides/fish-salmon.html": {
   "published": "2026-10-30",
@@ -31,8 +31,8 @@
  },
  "src/sections/airfryer/guides/frozen-dumplings.html": {
   "published": "2026-10-30",
-  "modified": "2026-11-09",
-  "hash": "dad53c483405b51eb813cf88114f629f"
+  "modified": "2026-11-30",
+  "hash": "725f6d997c946fedbc81236c6bbb5ecf"
  },
  "src/sections/airfryer/guides/frozen-french-fries.html": {
   "published": "2026-10-30",
@@ -61,8 +61,8 @@
  },
  "src/sections/airfryer/guides/whole-chicken.html": {
   "published": "2026-10-30",
-  "modified": "2026-11-07",
-  "hash": "61e8416462878b06b26a31ae46be6915"
+  "modified": "2026-11-30",
+  "hash": "7fb2a3e510715c657f1918d1673e4e32"
  },
  "src/sections/airfryer/items.json": {
   "published": "2026-10-30",
@@ -166,8 +166,8 @@
  },
  "src/sections/boil-times/guides/somen-noodles.html": {
   "published": "2026-10-30",
-  "modified": "2026-10-30",
-  "hash": "ea4ddd22f264a0a019f36ba5d3373a29"
+  "modified": "2026-11-30",
+  "hash": "b9f6352f1bc4f0d173b21d34345421a3"
  },
  "src/sections/boil-times/items.json": {
   "published": "2026-10-30",
@@ -531,8 +531,8 @@
  },
  "src/sections/microwave/guides/watt-conversion.html": {
   "published": "2026-10-30",
-  "modified": "2026-10-30",
-  "hash": "432439c757890ddda374195175e63a93"
+  "modified": "2026-11-30",
+  "hash": "6484b0c8a856f0f442d9492a1d9ae27d"
  },
  "src/sections/microwave/items.json": {
   "published": "2026-10-30",
@@ -686,8 +686,8 @@
  },
  "src/sections/rice-water/guides/fix-rice.html": {
   "published": "2026-10-30",
-  "modified": "2026-10-30",
-  "hash": "cb3315d03ced8a10b755621c48b83500"
+  "modified": "2026-11-30",
+  "hash": "92bee1ed5824898eaea9b63f1defa034"
  },
  "src/sections/rice-water/guides/leftover-rice.html": {
   "published": "2026-11-09",
@@ -701,8 +701,8 @@
  },
  "src/sections/rice-water/guides/pot-rice.html": {
   "published": "2026-10-30",
-  "modified": "2026-11-23",
-  "hash": "afd1b82a3d8a179793085c059ab37cf9"
+  "modified": "2026-11-30",
+  "hash": "647bd440256291a9373fc4a2b561d62a"
  },
  "src/sections/rice-water/guides/rice-cooker-modes.html": {
   "published": "2026-11-09",
@@ -711,8 +711,8 @@
  },
  "src/sections/rice-water/guides/rice-storage.html": {
   "published": "2026-10-30",
-  "modified": "2026-11-07",
-  "hash": "7be48eaea7c093d4f6944a20e2c8c260"
+  "modified": "2026-11-30",
+  "hash": "dce54486e42eb5a6b2b73403c57a0f09"
  },
  "src/sections/rice-water/guides/soak-times.html": {
   "published": "2026-11-09",
@@ -761,8 +761,8 @@
  },
  "src/sections/seasonal/guides/autumn-produce.html": {
   "published": "2026-10-30",
-  "modified": "2026-11-07",
-  "hash": "4acf9deabd6ebbbc478fe906e310d015"
+  "modified": "2026-11-30",
+  "hash": "6625b066ada710fc58c1c83d07e10ea1"
  },
  "src/sections/seasonal/guides/fruit-cheong.html": {
   "published": "2026-11-02",
@@ -786,13 +786,13 @@
  },
  "src/sections/seasonal/guides/summer-produce.html": {
   "published": "2026-10-30",
-  "modified": "2026-11-07",
-  "hash": "e650f1059127a0de39d0e10b842dc4bc"
+  "modified": "2026-11-30",
+  "hash": "e180cc6f7cef31249e92e30d7932e151"
  },
  "src/sections/seasonal/guides/winter-produce.html": {
   "published": "2026-10-30",
-  "modified": "2026-11-07",
-  "hash": "96a51b21eb8177d616f3d90285a071eb"
+  "modified": "2026-11-30",
+  "hash": "09f8acbcf71a5ac087fb423458e3ccf1"
  },
  "src/sections/seasonal/items.json": {
   "published": "2026-10-30",
