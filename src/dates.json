@@ -39,6 +39,11 @@
   "modified": "2026-10-30",
   "hash": "77dc51fdf4b481283a17ed40ea426dbe"
  },
+ "src/sections/airfryer/guides/frozen-fried.html": {
+  "published": "2026-11-30",
+  "modified": "2026-11-30",
+  "hash": "6a754cd297532f2b4f2d6910d9f725c3"
+ },
  "src/sections/airfryer/guides/parchment-paper-safety.html": {
   "published": "2026-10-30",
   "modified": "2026-11-07",
@@ -66,8 +71,8 @@
  },
  "src/sections/airfryer/items.json": {
   "published": "2026-10-30",
-  "modified": "2026-10-30",
-  "hash": "fdd110629be1fc45bea70407e9c00c53"
+  "modified": "2026-11-30",
+  "hash": "f3b57b457ea93d624718c1411f0577f6"
  },
  "src/sections/airfryer/section.json": {
   "published": "2026-10-30",
