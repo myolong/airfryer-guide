@@ -379,6 +379,11 @@
   "modified": "2026-11-16",
   "hash": "11e58ffbf0cc9847372bbebc60f0133f"
  },
+ "src/sections/holiday-table/guides/dongji-patjuk.html": {
+  "published": "2026-12-01",
+  "modified": "2026-12-01",
+  "hash": "99e74b127ce335160153ee7e175cc647"
+ },
  "src/sections/holiday-table/guides/prep-schedule.html": {
   "published": "2026-11-13",
   "modified": "2026-11-13",
@@ -478,6 +483,11 @@
   "published": "2026-11-03",
   "modified": "2026-11-20",
   "hash": "00b72cb59e4dcca2759ecff208ef9854"
+ },
+ "src/sections/measure/guides/party-portions.html": {
+  "published": "2026-12-01",
+  "modified": "2026-12-01",
+  "hash": "2eb2efb1c9500f7025066cf4792df8cf"
  },
  "src/sections/measure/guides/weights.html": {
   "published": "2026-11-03",
