@@ -16,8 +16,8 @@
  },
  "src/sections/airfryer/guides/cleaning.html": {
   "published": "2026-10-30",
-  "modified": "2026-10-30",
-  "hash": "c670093d49f81ded43467a01e0096bee"
+  "modified": "2026-12-02",
+  "hash": "bcc14d370c8a39d2f5d17478fc2b9978"
  },
  "src/sections/airfryer/guides/first-use.html": {
   "published": "2026-10-30",
@@ -76,13 +76,13 @@
  },
  "src/sections/airfryer/section.json": {
   "published": "2026-10-30",
-  "modified": "2026-11-16",
-  "hash": "d8198551f4cb65138823161daa545613"
+  "modified": "2026-12-02",
+  "hash": "7b6e3aa308e71f4e4db117b1f2899eaf"
  },
  "src/sections/appliance-cleaning/guides/aircon-filter.html": {
   "published": "2026-10-30",
-  "modified": "2026-10-30",
-  "hash": "befa8819f333c3ff291cf40e8c0d46dd"
+  "modified": "2026-12-02",
+  "hash": "2fe747989a0df38966e41b04136549bf"
  },
  "src/sections/appliance-cleaning/guides/dishwasher-smell.html": {
   "published": "2026-11-13",
@@ -96,8 +96,8 @@
  },
  "src/sections/appliance-cleaning/guides/fridge-cleaning.html": {
   "published": "2026-10-30",
-  "modified": "2026-11-30",
-  "hash": "242908673b95b37fcaf60a961b2eb684"
+  "modified": "2026-12-02",
+  "hash": "c61c6877000d0a8d8d9d93fec93929b1"
  },
  "src/sections/appliance-cleaning/guides/humidifier.html": {
   "published": "2026-10-30",
@@ -131,13 +131,13 @@
  },
  "src/sections/bills/guides/bill-reading.html": {
   "published": "2026-11-02",
-  "modified": "2026-11-07",
-  "hash": "67b4914209bc120ba0af48e10f9f1755"
+  "modified": "2026-12-02",
+  "hash": "de4d9f27d42106d170855735bfea32ca"
  },
  "src/sections/bills/guides/online-bills.html": {
   "published": "2026-11-02",
-  "modified": "2026-11-30",
-  "hash": "33e915953969042a25accfa12016f347"
+  "modified": "2026-12-02",
+  "hash": "d09c457def8a5805fd0ee7ce01363a2e"
  },
  "src/sections/bills/guides/water-leak.html": {
   "published": "2026-11-02",
@@ -166,8 +166,8 @@
  },
  "src/sections/boil-times/guides/pasta.html": {
   "published": "2026-10-30",
-  "modified": "2026-11-23",
-  "hash": "0e419eb5d2ccfcec044d2e488f41f029"
+  "modified": "2026-12-02",
+  "hash": "f1f369e0d2363d998605e586511a0c29"
  },
  "src/sections/boil-times/guides/somen-noodles.html": {
   "published": "2026-10-30",
@@ -241,8 +241,8 @@
  },
  "src/sections/bulky-waste/guides/confusing-items.html": {
   "published": "2026-10-30",
-  "modified": "2026-11-07",
-  "hash": "05cb3e6b11ce11fad23792407dec7e97"
+  "modified": "2026-12-02",
+  "hash": "73724f68c37bfbb1d2584de4f3fb920f"
  },
  "src/sections/bulky-waste/guides/free-appliance-pickup.html": {
   "published": "2026-10-30",
@@ -261,8 +261,8 @@
  },
  "src/sections/bulky-waste/guides/moving-disposal.html": {
   "published": "2026-10-30",
-  "modified": "2026-11-30",
-  "hash": "fe3a26584de2f64a233f967952dd0e8b"
+  "modified": "2026-12-02",
+  "hash": "7a312936e6ed1906742276736cee7a5c"
  },
  "src/sections/bulky-waste/items.json": {
   "published": "2026-10-30",
@@ -276,18 +276,18 @@
  },
  "src/sections/clothes-care/guides/knit-wool.html": {
   "published": "2026-11-02",
-  "modified": "2026-11-20",
-  "hash": "4547e99fc86a29bc45a4f4372607ac04"
+  "modified": "2026-12-02",
+  "hash": "03aff1a3a68f6138f359d3028a5d3fea"
  },
  "src/sections/clothes-care/guides/padding.html": {
   "published": "2026-11-02",
-  "modified": "2026-11-20",
-  "hash": "29a862e723472c2f17fd12c9a899e33c"
+  "modified": "2026-12-02",
+  "hash": "b7bc7fa2376f5ec5431d9641273748b4"
  },
  "src/sections/clothes-care/guides/seasonal-swap.html": {
   "published": "2026-11-02",
-  "modified": "2026-11-20",
-  "hash": "ce456a6c3f3e9a70b3a154424e58e6d6"
+  "modified": "2026-12-02",
+  "hash": "d9cb8ea384111f8ddfc0372732815fc9"
  },
  "src/sections/clothes-care/guides/winter-bedding.html": {
   "published": "2026-11-02",
@@ -356,8 +356,8 @@
  },
  "src/sections/food-waste/guides/basics.html": {
   "published": "2026-10-30",
-  "modified": "2026-11-20",
-  "hash": "8370dc935e4fc260429393d710b10ea7"
+  "modified": "2026-12-02",
+  "hash": "49d3505ce16f4f0c62dda7e2dfe580e0"
  },
  "src/sections/food-waste/guides/fruit-peels.html": {
   "published": "2026-10-30",
@@ -381,13 +381,13 @@
  },
  "src/sections/holiday-table/guides/dongji-patjuk.html": {
   "published": "2026-12-01",
-  "modified": "2026-12-01",
-  "hash": "99e74b127ce335160153ee7e175cc647"
+  "modified": "2026-12-02",
+  "hash": "4bc211c231da07cf37e413bfb43bda0b"
  },
  "src/sections/holiday-table/guides/prep-schedule.html": {
   "published": "2026-11-13",
-  "modified": "2026-11-13",
-  "hash": "6033e9dd2bb3e2b151c2b940b33d9b20"
+  "modified": "2026-12-02",
+  "hash": "f972debaf037cfb7f38c36057262d657"
  },
  "src/sections/holiday-table/guides/table-basics.html": {
   "published": "2026-11-13",
@@ -441,13 +441,13 @@
  },
  "src/sections/laundry-symbols/guides/symbol-guide.html": {
   "published": "2026-11-11",
-  "modified": "2026-11-20",
-  "hash": "90d20929ce2f69c9c78cca2aa9f9db35"
+  "modified": "2026-12-02",
+  "hash": "8fc9479a76aab564e8359022369fe2b6"
  },
  "src/sections/laundry-symbols/guides/wash-courses.html": {
   "published": "2026-11-27",
-  "modified": "2026-11-27",
-  "hash": "fe8be18333b424a14194d2e7f024187c"
+  "modified": "2026-12-02",
+  "hash": "c3aeb993c998bdf65308371a156d68d3"
  },
  "src/sections/laundry-symbols/items.json": {
   "published": "2026-11-11",
@@ -486,8 +486,8 @@
  },
  "src/sections/measure/guides/party-portions.html": {
   "published": "2026-12-01",
-  "modified": "2026-12-01",
-  "hash": "2eb2efb1c9500f7025066cf4792df8cf"
+  "modified": "2026-12-02",
+  "hash": "59efde61958f50a9b894f108c9adc383"
  },
  "src/sections/measure/guides/weights.html": {
   "published": "2026-11-03",
@@ -501,8 +501,8 @@
  },
  "src/sections/measure/section.json": {
   "published": "2026-11-03",
-  "modified": "2026-11-16",
-  "hash": "0d7f08defe13022922486100a7fead1a"
+  "modified": "2026-12-02",
+  "hash": "05c2af638d30a21c854c33758df1d6a3"
  },
  "src/sections/meat-cuts/guides/beef-cuts.html": {
   "published": "2026-11-07",
@@ -536,8 +536,8 @@
  },
  "src/sections/microwave/guides/reheat-tips.html": {
   "published": "2026-10-30",
-  "modified": "2026-11-07",
-  "hash": "7c412b731a8ce2551590996d39d5a2ab"
+  "modified": "2026-12-02",
+  "hash": "cf5c97b69ed843fa6ebacc9cb0a33b2a"
  },
  "src/sections/microwave/guides/simple-recipes.html": {
   "published": "2026-11-06",
@@ -561,8 +561,8 @@
  },
  "src/sections/mold/guides/bathroom-mold.html": {
   "published": "2026-11-06",
-  "modified": "2026-11-06",
-  "hash": "83ab3341c07686c9da49905064753415"
+  "modified": "2026-12-02",
+  "hash": "7c5c09b5c245705c83116d8bf5b1eadc"
  },
  "src/sections/mold/guides/limescale.html": {
   "published": "2026-11-06",
@@ -586,8 +586,8 @@
  },
  "src/sections/move-in/guides/after-moving.html": {
   "published": "2026-11-10",
-  "modified": "2026-11-10",
-  "hash": "520a8b5b26d0c78730b9338c35f07b81"
+  "modified": "2026-12-02",
+  "hash": "005eb1e8897d93cc9a07518104cb62e6"
  },
  "src/sections/move-in/guides/before-moving.html": {
   "published": "2026-11-10",
@@ -746,8 +746,8 @@
  },
  "src/sections/rice-water/section.json": {
   "published": "2026-10-30",
-  "modified": "2026-11-16",
-  "hash": "79fd015ca4b367828ab6f68103b4eae5"
+  "modified": "2026-12-02",
+  "hash": "87702cd2243426ed1c7d581307b53ae5"
  },
  "src/sections/sauce/guides/basics.html": {
   "published": "2026-11-05",
@@ -796,8 +796,8 @@
  },
  "src/sections/seasonal/guides/spring-produce.html": {
   "published": "2026-10-30",
-  "modified": "2026-11-20",
-  "hash": "202ab07843adc47016522550b334d0c3"
+  "modified": "2026-12-02",
+  "hash": "0298b07f55bf8dcc832dfbe890cd1c2f"
  },
  "src/sections/seasonal/guides/summer-produce.html": {
   "published": "2026-10-30",
@@ -806,8 +806,8 @@
  },
  "src/sections/seasonal/guides/winter-produce.html": {
   "published": "2026-10-30",
-  "modified": "2026-11-30",
-  "hash": "09f8acbcf71a5ac087fb423458e3ccf1"
+  "modified": "2026-12-02",
+  "hash": "01cd6b1602d5c117121a0642b72e7b4f"
  },
  "src/sections/seasonal/items.json": {
   "published": "2026-10-30",
@@ -831,8 +831,8 @@
  },
  "src/sections/stains/guides/oxygen-bleach.html": {
   "published": "2026-10-30",
-  "modified": "2026-11-30",
-  "hash": "ec9abd913a3b41c00984e14c5c076719"
+  "modified": "2026-12-02",
+  "hash": "9bdc384d8b3959c3a139003364a19e6c"
  },
  "src/sections/stains/guides/sofa-mattress.html": {
   "published": "2026-11-04",
