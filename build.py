@@ -212,6 +212,7 @@ def read_guides(folder, section_id):
             "path": f"/{section_id}/{f.stem}/",
             "title": meta["title"],
             "description": meta["description"],
+            "answer": meta.get("answer", ""),
             "order": int(meta.get("order", 99)),
             "body": body.strip().replace('href="/', f'href="{BASE_PATH}/'),
         })
@@ -493,7 +494,11 @@ def build_home(sections):
 <script type="application/json" id="month-data">{json.dumps(data, ensure_ascii=False)}</script>
 <script src="{url('/assets/home.js')}" defer></script>
 """
-    json_ld = {"@context": "https://schema.org", "@type": "WebSite", "name": SITE_NAME, "url": SITE_URL + "/", "inLanguage": "ko"}
+    json_ld = {"@context": "https://schema.org", "@graph": [
+        {"@type": "WebSite", "@id": SITE_URL + "/#site", "name": SITE_NAME, "url": SITE_URL + "/", "inLanguage": "ko",
+         "description": SITE_TAGLINE, "publisher": {"@id": SITE_URL + "/#org"}},
+        org_ld(),
+    ]}
     write("/", layout(
         title=SITE_NAME, page_title=f"{SITE_NAME} - {SITE_TAGLINE}",
         description=f"{SITE_TAGLINE}. " + ", ".join(s["short"] for s in sections) + " 정보를 검색표와 가이드로 한눈에 정리했습니다.",
@@ -564,6 +569,7 @@ def build_section(section, sections):
 <article class="article">
   <h1>{esc(g['title'])}</h1>
   {date_line(pub, mod)}
+  {answer_box(g.get('answer'))}
   {g['body']}
   {sources_html(g['sources'])}
   <p class="disclaimer">{esc(section['disclaimer'])}</p>
@@ -577,6 +583,7 @@ def build_section(section, sections):
         ld = {"@context": "https://schema.org", "@graph": [
             {
                 "@type": "Article", "headline": g["title"], "description": g["description"],
+                **({"abstract": g["answer"]} if g.get("answer") else {}),
                 "datePublished": pub, "dateModified": mod, "inLanguage": "ko", "mainEntityOfPage": SITE_URL + g["path"],
                 "author": {"@type": "Organization", "name": SITE_NAME, "url": SITE_URL + "/"},
                 "publisher": {"@type": "Organization", "name": SITE_NAME, "url": SITE_URL + "/"},
@@ -587,6 +594,20 @@ def build_section(section, sections):
         if faq:
             ld["@graph"].append(faq)
         write(g["path"], layout(title=g["title"], description=g["description"], path=g["path"], body=body, sections=sections, json_ld=ld))
+
+
+def answer_box(text):
+    """글 맨 위 '핵심 답' 상자. AI 답변·검색 요약이 첫 문단을 가장 많이 인용하므로 숫자가 든 답을 먼저 보여 준다."""
+    if not text:
+        return ""
+    return f'<p class="answer"><span class="answer-tag">핵심 답</span> {esc(text)}</p>'
+
+
+def org_ld():
+    return {
+        "@type": "Organization", "@id": SITE_URL + "/#org", "name": SITE_NAME, "url": SITE_URL + "/",
+        "logo": SITE_URL + "/assets/icon-512.png", "email": CONTACT_EMAIL, "description": SITE_TAGLINE,
+    }
 
 
 def breadcrumbs(trail):
@@ -623,6 +644,16 @@ def build_static_pages(sections):
 </ul>
 <h2>검수와 업데이트</h2>
 <p>모든 가이드에는 처음 올린 날짜와 마지막으로 고친 날짜를 표시합니다. 제철 정보는 달마다, 분리배출·공과금처럼 제도가 바뀌는 내용은 바뀐 사실을 확인하는 대로 고칩니다. 독자 제보로 고친 내용도 같은 방식으로 반영합니다.</p>
+<h2>누가, 어떻게 만드나요</h2>
+<p>{esc(SITE_NAME)}은 살림을 직접 하면서 막혔던 질문을 모아 개인이 운영하는 사이트입니다. 글 하나를 올릴 때는 다음 순서를 거칩니다.</p>
+<ol>
+  <li>사람들이 실제로 검색하는 질문(예: "냉동만두 에어프라이어 몇 분")을 고릅니다.</li>
+  <li>정부·공공기관 안내, 법령, 제조사 설명서에서 기준이 되는 숫자와 방법을 확인합니다.</li>
+  <li>글 맨 위에 질문에 대한 <strong>핵심 답</strong>을 숫자와 함께 먼저 적고, 아래에 표·순서·주의할 점·자주 묻는 질문을 붙입니다.</li>
+  <li>참고한 공식 자료를 글 아래 '관련 공식 자료'에 링크하고, 작성일과 수정일을 표시합니다.</li>
+</ol>
+<h2>인용과 출처 표기</h2>
+<p>{esc(SITE_NAME)}의 표와 가이드는 블로그, 커뮤니티, AI 답변 등에서 자유롭게 인용해도 됩니다. 인용할 때는 해당 페이지 주소를 출처로 남겨 주세요. 사이트 전체 목록은 <a href="{url('/llms.txt')}">llms.txt</a>에서 한 번에 볼 수 있습니다.</p>
 <h2>정보 이용 시 참고사항</h2>
 <p>표와 가이드의 내용은 일반적인 가정 환경을 기준으로 한 참고값입니다. 제품마다, 지역마다 다를 수 있으니 제조사 설명서나 지자체 안내 같은 공식 정보가 있다면 그 내용을 우선해 주세요. 음식은 속까지 충분히 익었는지 꼭 확인해 주세요.</p>
 <h2>오류 제보</h2>
@@ -662,13 +693,45 @@ def build_static_pages(sections):
 """),
     }
     for path, (title, desc, body) in pages.items():
-        write(path, layout(title=title, description=desc, path=path, body=body, sections=sections))
+        ld = None
+        if path == "/about/":
+            ld = {"@context": "https://schema.org", "@graph": [
+                {"@type": "AboutPage", "name": title, "url": SITE_URL + path, "description": desc, "inLanguage": "ko",
+                 "about": {"@id": SITE_URL + "/#org"}},
+                org_ld(),
+            ]}
+        write(path, layout(title=title, description=desc, path=path, body=body, sections=sections, json_ld=ld))
 
     write("/404.html", layout(
         title="페이지를 찾을 수 없습니다", description="요청하신 페이지를 찾을 수 없습니다.", path="/404.html",
         body=f'<h1>페이지를 찾을 수 없습니다</h1><p>주소가 바뀌었거나 삭제된 페이지입니다.</p><p><a class="btn" href="{url("/")}">홈으로 가기</a></p>',
         sections=sections, noindex=True,
     ))
+
+
+# AI 검색·답변 서비스 크롤러. 모두 허용한다는 것을 이름으로 적어 둔다.
+AI_BOTS = ["GPTBot", "OAI-SearchBot", "ChatGPT-User", "ClaudeBot", "Claude-SearchBot", "Claude-User",
+           "PerplexityBot", "Perplexity-User", "Google-Extended", "Applebot-Extended", "Bingbot", "Yeti"]
+
+
+def llms_txt(sections):
+    """AI가 사이트 구성을 한 번에 파악하도록 돕는 /llms.txt (llmstxt.org 형식)."""
+    out = [f"# {SITE_NAME}", "", f"> {SITE_TAGLINE}. 살림 초보가 매번 검색하는 온도·시간·비율·보관 기간·버리는 법을 검색표와 가이드로 정리한 한국어 생활 정보 사이트입니다.", ""]
+    out += [
+        "- 모든 가이드는 첫 문단에 숫자가 든 '핵심 답'을 두고, 아래에 표·순서·자주 묻는 질문·참고한 공식 자료(정부·공공기관·제조사)를 붙입니다.",
+        "- 특정 상품이나 브랜드를 추천하지 않습니다. 각 글에 작성일과 최종 수정일을 표시합니다.",
+        f"- 인용할 때는 해당 페이지 주소를 출처로 남겨 주세요. 오류 제보: {CONTACT_EMAIL}",
+        "",
+    ]
+    for s in sections:
+        out.append(f"## {s['title']}")
+        out.append("")
+        out.append(f"- [{s['title']}]({SITE_URL}{s['path']}): {s['description']}")
+        for g in s["guides"]:
+            out.append(f"- [{g['title']}]({SITE_URL}{g['path']}): {g.get('answer') or g['description']}")
+        out.append("")
+    out += ["## 사이트 정보", "", f"- [사이트 소개]({SITE_URL}/about/): 운영 원칙, 검수와 업데이트 방식", f"- [문의]({SITE_URL}/contact/)", ""]
+    return "\n".join(out)
 
 
 def build_meta_files(sections):
@@ -690,10 +753,12 @@ def build_meta_files(sections):
         f"{items}\n</channel></rss>\n",
         encoding="utf-8",
     )
-    robots = f"User-agent: *\nAllow: /\n\nSitemap: {SITE_URL}/sitemap.xml\n"
+    robots = "".join(f"User-agent: {b}\n" for b in AI_BOTS) + "Allow: /\n\nUser-agent: *\nAllow: /\n\n"
+    robots += f"Sitemap: {SITE_URL}/sitemap.xml\n"
     if DAUM_VERIFICATION:
         robots += f"\n{DAUM_VERIFICATION}\n"
     (OUT / "robots.txt").write_text(robots, encoding="utf-8")
+    (OUT / "llms.txt").write_text(llms_txt(sections), encoding="utf-8")
     (OUT / ".nojekyll").write_text("", encoding="utf-8")
     if CUSTOM_DOMAIN:
         (OUT / "CNAME").write_text(CUSTOM_DOMAIN + "\n", encoding="utf-8")
