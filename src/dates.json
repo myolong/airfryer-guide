@@ -131,8 +131,13 @@
  },
  "src/sections/bills/guides/bill-reading.html": {
   "published": "2026-11-02",
-  "modified": "2026-12-02",
-  "hash": "de4d9f27d42106d170855735bfea32ca"
+  "modified": "2026-12-03",
+  "hash": "3739ec1e73e675216a7cb0c9eec59053"
+ },
+ "src/sections/bills/guides/heater-electricity.html": {
+  "published": "2026-12-03",
+  "modified": "2026-12-03",
+  "hash": "a181891b29b2ecf7dace3b4c0d5ae1a8"
  },
  "src/sections/bills/guides/online-bills.html": {
   "published": "2026-11-02",
@@ -146,8 +151,8 @@
  },
  "src/sections/bills/items.json": {
   "published": "2026-11-02",
-  "modified": "2026-11-02",
-  "hash": "e06b98147b71a5e5f5223abd09352dbd"
+  "modified": "2026-12-03",
+  "hash": "f7d29d61d1293a6b6e0cf4035066ca91"
  },
  "src/sections/bills/section.json": {
   "published": "2026-11-02",
@@ -901,8 +906,8 @@
  },
  "src/sections/winter-home/guides/heating-check.html": {
   "published": "2026-11-10",
-  "modified": "2026-11-10",
-  "hash": "f1fa93bf168483bdff6ff5ad4072b7ab"
+  "modified": "2026-12-03",
+  "hash": "948f7b45d283710a0ad76e15bdb37528"
  },
  "src/sections/winter-home/items.json": {
   "published": "2026-11-07",
