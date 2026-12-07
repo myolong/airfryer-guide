@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://salimdict.com/</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://salimdict.com/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://salimdict.com/airfryer/</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://salimdict.com/microwave/</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://salimdict.com/rice-water/</loc><lastmod>2026-12-03</lastmod></url>
@@ -9,7 +9,7 @@
   <url><loc>https://salimdict.com/measure/</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://salimdict.com/broth/</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://salimdict.com/sauce/</loc><lastmod>2026-12-03</lastmod></url>
-  <url><loc>https://salimdict.com/meat-cuts/</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://salimdict.com/meat-cuts/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://salimdict.com/expiry-date/</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://salimdict.com/food-storage/</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://salimdict.com/holiday-table/</loc><lastmod>2026-12-03</lastmod></url>
@@ -80,7 +80,8 @@
   <url><loc>https://salimdict.com/sauce/storage/</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://salimdict.com/meat-cuts/beef-cuts/</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://salimdict.com/meat-cuts/pork-cuts/</loc><lastmod>2026-12-03</lastmod></url>
-  <url><loc>https://salimdict.com/meat-cuts/chicken-cuts/</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://salimdict.com/meat-cuts/chicken-cuts/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://salimdict.com/meat-cuts/chicken-blood/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://salimdict.com/expiry-date/label-basics/</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://salimdict.com/expiry-date/eggs/</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://salimdict.com/expiry-date/spoiled-signs/</loc><lastmod>2026-12-03</lastmod></url>
@@ -156,7 +157,7 @@
   <url><loc>https://salimdict.com/move-in/handover/</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://salimdict.com/replace-cycle/bathroom-kitchen/</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://salimdict.com/replace-cycle/bedroom-appliance/</loc><lastmod>2026-12-03</lastmod></url>
-  <url><loc>https://salimdict.com/about/</loc><lastmod>2026-12-03</lastmod></url>
-  <url><loc>https://salimdict.com/privacy/</loc><lastmod>2026-12-03</lastmod></url>
-  <url><loc>https://salimdict.com/contact/</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://salimdict.com/about/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://salimdict.com/privacy/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://salimdict.com/contact/</loc><lastmod>2026-12-07</lastmod></url>
 </urlset>
