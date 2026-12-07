@@ -514,10 +514,15 @@
   "modified": "2026-12-03",
   "hash": "de6e0512ff4f220b1c84cbd2e48a08ee"
  },
+ "src/sections/meat-cuts/guides/chicken-blood.html": {
+  "published": "2026-12-07",
+  "modified": "2026-12-07",
+  "hash": "5e87cc31e6778a715d43b8ed14ba2630"
+ },
  "src/sections/meat-cuts/guides/chicken-cuts.html": {
   "published": "2026-11-07",
-  "modified": "2026-12-03",
-  "hash": "106d451a5f82b678319b5b595ee92f48"
+  "modified": "2026-12-07",
+  "hash": "da87ede0bdb05e02c7bc983aab6ce094"
  },
  "src/sections/meat-cuts/guides/pork-cuts.html": {
   "published": "2026-11-07",
@@ -526,8 +531,8 @@
  },
  "src/sections/meat-cuts/items.json": {
   "published": "2026-11-07",
-  "modified": "2026-11-07",
-  "hash": "a98e9ad4652f7f31d2d3a641febe43b9"
+  "modified": "2026-12-07",
+  "hash": "710831af330ff7c07324628dafd6e47f"
  },
  "src/sections/meat-cuts/section.json": {
   "published": "2026-11-07",
