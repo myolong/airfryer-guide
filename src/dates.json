@@ -11,8 +11,8 @@
  },
  "src/sections/airfryer/guides/chicken-wings.html": {
   "published": "2026-10-30",
-  "modified": "2026-12-03",
-  "hash": "45e108362ba66212df442fede6d5873c"
+  "modified": "2026-12-09",
+  "hash": "50fecc1d3efd3387d9014acf0f702f72"
  },
  "src/sections/airfryer/guides/cleaning.html": {
   "published": "2026-10-30",
@@ -44,6 +44,11 @@
   "modified": "2026-12-03",
   "hash": "1a97646e824df73bce575d67f1b003cb"
  },
+ "src/sections/airfryer/guides/meat-times.html": {
+  "published": "2026-12-09",
+  "modified": "2026-12-09",
+  "hash": "0c1ffd769a5aeb897538cbc0f9df0b05"
+ },
  "src/sections/airfryer/guides/parchment-paper-safety.html": {
   "published": "2026-10-30",
   "modified": "2026-12-03",
@@ -51,8 +56,8 @@
  },
  "src/sections/airfryer/guides/pork-belly.html": {
   "published": "2026-10-30",
-  "modified": "2026-12-03",
-  "hash": "968f33273ffd0bf504a52cccbc72e04f"
+  "modified": "2026-12-09",
+  "hash": "f9d124c43d17e2340a3b0607ab621ae7"
  },
  "src/sections/airfryer/guides/reheat-chicken-pizza.html": {
   "published": "2026-10-30",
@@ -66,13 +71,13 @@
  },
  "src/sections/airfryer/guides/whole-chicken.html": {
   "published": "2026-10-30",
-  "modified": "2026-12-03",
-  "hash": "5576eb5061ecb4c68b33a818437d8912"
+  "modified": "2026-12-09",
+  "hash": "733c19bdcc504a8898aad1b6246193bb"
  },
  "src/sections/airfryer/items.json": {
   "published": "2026-10-30",
-  "modified": "2026-11-30",
-  "hash": "f3b57b457ea93d624718c1411f0577f6"
+  "modified": "2026-12-09",
+  "hash": "b68162d0a3133c33412212cd8df5d02d"
  },
  "src/sections/airfryer/section.json": {
   "published": "2026-10-30",
@@ -594,10 +599,15 @@
   "modified": "2026-11-16",
   "hash": "c1a5b11c7a16dae5d3efa76ee8f8efbb"
  },
+ "src/sections/move-in/guides/address-change.html": {
+  "published": "2026-12-09",
+  "modified": "2026-12-09",
+  "hash": "e21a6ece2341366fa62c9d59d4cea1cf"
+ },
  "src/sections/move-in/guides/after-moving.html": {
   "published": "2026-11-10",
-  "modified": "2026-12-03",
-  "hash": "1b5ed20c4b8ecd556407cf742b3e3d3a"
+  "modified": "2026-12-09",
+  "hash": "9ea246d8aed1538b594b99f576634a7c"
  },
  "src/sections/move-in/guides/before-moving.html": {
   "published": "2026-11-10",
@@ -616,8 +626,8 @@
  },
  "src/sections/move-in/items.json": {
   "published": "2026-11-10",
-  "modified": "2026-11-10",
-  "hash": "b963fcb79a4469ed39881577cd1526c8"
+  "modified": "2026-12-09",
+  "hash": "19fbf0fd15ed452b9f0e5bcc01a1dca5"
  },
  "src/sections/move-in/section.json": {
   "published": "2026-11-10",
@@ -711,8 +721,8 @@
  },
  "src/sections/rice-water/guides/fix-rice.html": {
   "published": "2026-10-30",
-  "modified": "2026-12-03",
-  "hash": "dbe408ddb5e632a2fe28727134ec3645"
+  "modified": "2026-12-09",
+  "hash": "54c41992f84ff237d33200f54e0a1592"
  },
  "src/sections/rice-water/guides/leftover-rice.html": {
   "published": "2026-11-09",
@@ -749,10 +759,15 @@
   "modified": "2026-12-03",
   "hash": "626755d1b05142c2b4539a035bd6f738"
  },
+ "src/sections/rice-water/guides/undercooked-rice.html": {
+  "published": "2026-12-09",
+  "modified": "2026-12-09",
+  "hash": "02043bc2e0f2356ce2c84bb508e13697"
+ },
  "src/sections/rice-water/items.json": {
   "published": "2026-10-30",
-  "modified": "2026-11-26",
-  "hash": "7c184ddfe205fe19eea77727b290fd5e"
+  "modified": "2026-12-09",
+  "hash": "a6a8dd4889d6bb0a41767d2926dfda81"
  },
  "src/sections/rice-water/section.json": {
   "published": "2026-10-30",
