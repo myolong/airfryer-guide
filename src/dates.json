@@ -829,15 +829,20 @@
   "modified": "2026-12-03",
   "hash": "6411e4040449608cdce573e8fbd32328"
  },
+ "src/sections/seasonal/guides/tangerine.html": {
+  "published": "2026-12-10",
+  "modified": "2026-12-10",
+  "hash": "9759b709544e48b5a97cf7b93edbaf8e"
+ },
  "src/sections/seasonal/guides/winter-produce.html": {
   "published": "2026-10-30",
-  "modified": "2026-12-03",
-  "hash": "30c22b6e6e66c115f3419bfe3a63e879"
+  "modified": "2026-12-10",
+  "hash": "acfd54380976acaff5e0929a8f7d2cdc"
  },
  "src/sections/seasonal/items.json": {
   "published": "2026-10-30",
-  "modified": "2026-11-02",
-  "hash": "b506caeaa096c17fbb2acc98a46982b1"
+  "modified": "2026-12-10",
+  "hash": "22790fdb5aab14bfa4cda5d94b79d408"
  },
  "src/sections/seasonal/section.json": {
   "published": "2026-10-30",
