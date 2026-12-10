@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://salimdict.com/</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://salimdict.com/</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://salimdict.com/airfryer/</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://salimdict.com/microwave/</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://salimdict.com/rice-water/</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://salimdict.com/boil-times/</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://salimdict.com/seasonal/</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://salimdict.com/seasonal/</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://salimdict.com/measure/</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://salimdict.com/broth/</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://salimdict.com/sauce/</loc><lastmod>2026-12-03</lastmod></url>
@@ -67,10 +67,11 @@
   <url><loc>https://salimdict.com/seasonal/spring-produce/</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://salimdict.com/seasonal/summer-produce/</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://salimdict.com/seasonal/autumn-produce/</loc><lastmod>2026-12-03</lastmod></url>
-  <url><loc>https://salimdict.com/seasonal/winter-produce/</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://salimdict.com/seasonal/winter-produce/</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://salimdict.com/seasonal/seafood/</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://salimdict.com/seasonal/kimjang/</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://salimdict.com/seasonal/fruit-cheong/</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://salimdict.com/seasonal/tangerine/</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://salimdict.com/measure/basics/</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://salimdict.com/measure/weights/</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://salimdict.com/measure/party-portions/</loc><lastmod>2026-12-03</lastmod></url>
@@ -160,7 +161,7 @@
   <url><loc>https://salimdict.com/move-in/address-change/</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://salimdict.com/replace-cycle/bathroom-kitchen/</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://salimdict.com/replace-cycle/bedroom-appliance/</loc><lastmod>2026-12-03</lastmod></url>
-  <url><loc>https://salimdict.com/about/</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://salimdict.com/privacy/</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://salimdict.com/contact/</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://salimdict.com/about/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://salimdict.com/privacy/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://salimdict.com/contact/</loc><lastmod>2026-12-10</lastmod></url>
 </urlset>
