@@ -101,8 +101,8 @@
  },
  "src/sections/appliance-cleaning/guides/fridge-cleaning.html": {
   "published": "2026-10-30",
-  "modified": "2026-12-03",
-  "hash": "0cbf8bf7a13e2b257c8da20702c844d5"
+  "modified": "2026-12-10",
+  "hash": "24be696d11d21ed0a2c078953934c25a"
  },
  "src/sections/appliance-cleaning/guides/humidifier.html": {
   "published": "2026-10-30",
@@ -111,8 +111,8 @@
  },
  "src/sections/appliance-cleaning/guides/range-hood.html": {
   "published": "2026-10-30",
-  "modified": "2026-12-03",
-  "hash": "fd9cafd58abf8919864e325f4a095865"
+  "modified": "2026-12-10",
+  "hash": "38b05ea9262fbd466448ecb3b089591a"
  },
  "src/sections/appliance-cleaning/guides/robot-vacuum.html": {
   "published": "2026-11-13",
@@ -576,8 +576,8 @@
  },
  "src/sections/mold/guides/bathroom-mold.html": {
   "published": "2026-11-06",
-  "modified": "2026-12-03",
-  "hash": "109d40e8ea510cc9adbf83f4f33c932e"
+  "modified": "2026-12-10",
+  "hash": "551c7c1c8c1ffc88d1023f37d0bc1e1b"
  },
  "src/sections/mold/guides/limescale.html": {
   "published": "2026-11-06",
@@ -636,8 +636,8 @@
  },
  "src/sections/organize/guides/basics.html": {
   "published": "2026-11-17",
-  "modified": "2026-12-03",
-  "hash": "3d37e7a76fc1c1178ef8abbf5882973d"
+  "modified": "2026-12-10",
+  "hash": "a62f156f6faad5084ef0dcf03ae2038f"
  },
  "src/sections/organize/guides/closet-entrance.html": {
   "published": "2026-11-17",
@@ -654,10 +654,15 @@
   "modified": "2026-12-03",
   "hash": "46e5d983db35eadb67e717b2e8b39029"
  },
+ "src/sections/organize/guides/year-end-cleaning.html": {
+  "published": "2026-12-10",
+  "modified": "2026-12-10",
+  "hash": "6449cd613517557b42062dc66923dc3d"
+ },
  "src/sections/organize/items.json": {
   "published": "2026-11-17",
-  "modified": "2026-11-17",
-  "hash": "bb3b3a73ef2a1b2ea7e236f24f39a7e5"
+  "modified": "2026-12-10",
+  "hash": "08963bea8e333008a9d828cbf83b36fc"
  },
  "src/sections/organize/section.json": {
   "published": "2026-11-17",
