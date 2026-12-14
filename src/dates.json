@@ -121,8 +121,8 @@
  },
  "src/sections/appliance-cleaning/guides/washing-machine-tub.html": {
   "published": "2026-10-30",
-  "modified": "2026-12-03",
-  "hash": "82c5dd08fa1e937b8e3326276177cdc4"
+  "modified": "2026-12-14",
+  "hash": "8266d57f219bbf341e3ca73ae8314948"
  },
  "src/sections/appliance-cleaning/items.json": {
   "published": "2026-10-30",
@@ -284,6 +284,11 @@
   "modified": "2026-11-16",
   "hash": "b20517cbb9ae7371b7a77dc1033cd5c9"
  },
+ "src/sections/clothes-care/guides/indoor-drying.html": {
+  "published": "2026-12-14",
+  "modified": "2026-12-14",
+  "hash": "a029bbd3b392a1ef93b4df6cb4daa506"
+ },
  "src/sections/clothes-care/guides/knit-wool.html": {
   "published": "2026-11-02",
   "modified": "2026-12-03",
@@ -306,8 +311,8 @@
  },
  "src/sections/clothes-care/items.json": {
   "published": "2026-11-02",
-  "modified": "2026-11-02",
-  "hash": "220931fae92e0cfacb78852fa6e63523"
+  "modified": "2026-12-14",
+  "hash": "7fd69ffffeaf72ca179558481bf90e92"
  },
  "src/sections/clothes-care/section.json": {
   "published": "2026-11-02",
@@ -866,8 +871,8 @@
  },
  "src/sections/stains/guides/oxygen-bleach.html": {
   "published": "2026-10-30",
-  "modified": "2026-12-03",
-  "hash": "81243f39917087ac76da34dcb71c1f3e"
+  "modified": "2026-12-14",
+  "hash": "9583e78dee34c0cdbf4b724a69b5267b"
  },
  "src/sections/stains/guides/sofa-mattress.html": {
   "published": "2026-11-04",
@@ -921,8 +926,8 @@
  },
  "src/sections/winter-home/guides/condensation.html": {
   "published": "2026-11-07",
-  "modified": "2026-12-03",
-  "hash": "38d632f63cbc9f12e03e065a866e94ab"
+  "modified": "2026-12-14",
+  "hash": "b02f312fe74f830890bf4bf43d10d2a4"
  },
  "src/sections/winter-home/guides/draft.html": {
   "published": "2026-11-07",
