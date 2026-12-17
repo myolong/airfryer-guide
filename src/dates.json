@@ -284,6 +284,36 @@
   "modified": "2026-11-16",
   "hash": "b20517cbb9ae7371b7a77dc1033cd5c9"
  },
+ "src/sections/clog/guides/drain-smell.html": {
+  "published": "2026-12-17",
+  "modified": "2026-12-17",
+  "hash": "42588029ba2db4f97fa03c0c2a85a714"
+ },
+ "src/sections/clog/guides/sink-clog.html": {
+  "published": "2026-12-17",
+  "modified": "2026-12-17",
+  "hash": "93dd3dfd86e48558a148cd0160985a92"
+ },
+ "src/sections/clog/guides/toilet-clog.html": {
+  "published": "2026-12-17",
+  "modified": "2026-12-17",
+  "hash": "f85b9967f6501a7b1614b613d7fc9059"
+ },
+ "src/sections/clog/guides/washbasin-clog.html": {
+  "published": "2026-12-17",
+  "modified": "2026-12-17",
+  "hash": "2dfe405106f812ccab6dec8d66b20957"
+ },
+ "src/sections/clog/items.json": {
+  "published": "2026-12-17",
+  "modified": "2026-12-17",
+  "hash": "eb841341cc2d4fec0bd97406598f5edc"
+ },
+ "src/sections/clog/section.json": {
+  "published": "2026-12-17",
+  "modified": "2026-12-17",
+  "hash": "9aa962d44e702fa2d1fc5b501cf42b12"
+ },
  "src/sections/clothes-care/guides/indoor-drying.html": {
   "published": "2026-12-14",
   "modified": "2026-12-14",
