@@ -924,6 +924,11 @@
   "modified": "2026-11-16",
   "hash": "8934148de0a4c2b7db3ba6b41aed6ddd"
  },
+ "src/sections/winter-home/guides/boiler-mode.html": {
+  "published": "2026-12-17",
+  "modified": "2026-12-17",
+  "hash": "bba62aea50136c39658806e289089fe9"
+ },
  "src/sections/winter-home/guides/condensation.html": {
   "published": "2026-11-07",
   "modified": "2026-12-14",
@@ -931,23 +936,23 @@
  },
  "src/sections/winter-home/guides/draft.html": {
   "published": "2026-11-07",
-  "modified": "2026-12-03",
-  "hash": "923113a711659e899da7b944b83b8dd9"
+  "modified": "2026-12-17",
+  "hash": "be42eef9f5b269d4df043ddca41fccbd"
  },
  "src/sections/winter-home/guides/freeze.html": {
   "published": "2026-11-07",
-  "modified": "2026-12-03",
-  "hash": "6dfd8a85a523b026d50c5cb8d2671ac8"
+  "modified": "2026-12-17",
+  "hash": "3fa198d9720483d8eb3c32e746f76995"
  },
  "src/sections/winter-home/guides/heating-check.html": {
   "published": "2026-11-10",
-  "modified": "2026-12-03",
-  "hash": "2695e77dfd543f757019c653ee63a343"
+  "modified": "2026-12-17",
+  "hash": "78abae76ca77cc69da5e5acc2fdfe0aa"
  },
  "src/sections/winter-home/items.json": {
   "published": "2026-11-07",
-  "modified": "2026-11-07",
-  "hash": "a77c05d26fd1d0ad4b27598d8097106c"
+  "modified": "2026-12-17",
+  "hash": "0360ce4fe7edd97a3a7ca410409ff81d"
  },
  "src/sections/winter-home/section.json": {
   "published": "2026-11-07",
