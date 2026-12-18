@@ -171,6 +171,7 @@ def series_bar():
 GAMES = [
     ("냥이 꼬리기차", "https://nyangtrain.com/", "아기냥이를 모아 가장 긴 기차 만들기", "nyangtrain"),
     ("붕어빵 사장님", "https://myolong.github.io/haru/", "반죽 붓고, 팥 넣고, 뒤집어서 가게 키우기", "bungeo"),
+    ("주차의 신", "https://myolong.github.io/parking/", "지하주차장 남은 한 칸에 한 번에 쏙 넣기", "parking"),
 ]
 
 def game_note():
