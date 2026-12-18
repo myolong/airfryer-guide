@@ -169,6 +169,11 @@
   "modified": "2026-12-07",
   "hash": "fb4b4127c23099e1b15e4aef61e9afe6"
  },
+ "src/sections/boil-times/guides/fresh-pasta.html": {
+  "published": "2026-12-18",
+  "modified": "2026-12-18",
+  "hash": "eaa5c2173a0477b45b1f433f99f22c7b"
+ },
  "src/sections/boil-times/guides/noodles-basics.html": {
   "published": "2026-10-30",
   "modified": "2026-12-03",
@@ -186,8 +191,8 @@
  },
  "src/sections/boil-times/items.json": {
   "published": "2026-10-30",
-  "modified": "2026-10-30",
-  "hash": "102ead80ba790d35956b47c1a2c22b0a"
+  "modified": "2026-12-18",
+  "hash": "01f48aa770d455fe5f46405fdfca156a"
  },
  "src/sections/boil-times/section.json": {
   "published": "2026-10-30",
@@ -414,10 +419,15 @@
   "modified": "2026-12-03",
   "hash": "779d22b0e01b3ef5284bfcf6898ca8ba"
  },
+ "src/sections/food-waste/guides/quince.html": {
+  "published": "2026-12-18",
+  "modified": "2026-12-18",
+  "hash": "65cd8a3982dac213b84e32f090d112be"
+ },
  "src/sections/food-waste/items.json": {
   "published": "2026-10-30",
-  "modified": "2026-10-30",
-  "hash": "83be723813aa3fcbf88dec1272e10525"
+  "modified": "2026-12-18",
+  "hash": "179bed72f71c46cb9c4148931d39062d"
  },
  "src/sections/food-waste/section.json": {
   "published": "2026-10-30",
@@ -764,6 +774,11 @@
   "modified": "2026-12-09",
   "hash": "54c41992f84ff237d33200f54e0a1592"
  },
+ "src/sections/rice-water/guides/germinated-brown-rice.html": {
+  "published": "2026-12-18",
+  "modified": "2026-12-18",
+  "hash": "cb7a96a67a3bc2eee282fb84f075e053"
+ },
  "src/sections/rice-water/guides/leftover-rice.html": {
   "published": "2026-11-09",
   "modified": "2026-12-03",
@@ -773,6 +788,11 @@
   "published": "2026-10-30",
   "modified": "2026-12-03",
   "hash": "a8cb13b7df784bab4a7bf6f803dcde2b"
+ },
+ "src/sections/rice-water/guides/oat-rice.html": {
+  "published": "2026-12-18",
+  "modified": "2026-12-18",
+  "hash": "16d093ab37db22df229453cfe4c9867a"
  },
  "src/sections/rice-water/guides/pot-rice.html": {
   "published": "2026-10-30",
@@ -806,8 +826,8 @@
  },
  "src/sections/rice-water/items.json": {
   "published": "2026-10-30",
-  "modified": "2026-12-09",
-  "hash": "a6a8dd4889d6bb0a41767d2926dfda81"
+  "modified": "2026-12-18",
+  "hash": "d454017cd7f049685a884e565a5bdb44"
  },
  "src/sections/rice-water/section.json": {
   "published": "2026-10-30",
