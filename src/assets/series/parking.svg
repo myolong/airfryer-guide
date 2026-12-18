@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="주차">
+  <rect x="14" y="14" width="172" height="172" rx="34" fill="#3f4a5a"/>
+  <path d="M40 40 V160 M160 40 V160" stroke="#fff4e6" stroke-width="7" stroke-dasharray="18 12" stroke-linecap="round"/>
+  <rect x="62" y="44" width="76" height="118" rx="24" fill="#f2c94c" stroke="#2b2a27" stroke-width="6"/>
+  <rect x="74" y="66" width="52" height="24" rx="8" fill="#bfe3f2" stroke="#2b2a27" stroke-width="5"/>
+  <rect x="74" y="118" width="52" height="20" rx="7" fill="#bfe3f2" stroke="#2b2a27" stroke-width="5"/>
+  <circle cx="78" cy="52" r="5" fill="#fff"/><circle cx="122" cy="52" r="5" fill="#fff"/>
+  <rect x="54" y="62" width="10" height="22" rx="4" fill="#2b2a27"/><rect x="136" y="62" width="10" height="22" rx="4" fill="#2b2a27"/>
+  <rect x="54" y="122" width="10" height="22" rx="4" fill="#2b2a27"/><rect x="136" y="122" width="10" height="22" rx="4" fill="#2b2a27"/>
+  <circle cx="160" cy="40" r="22" fill="#2f7fd8" stroke="#fff" stroke-width="5"/>
+  <text x="160" y="50" text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="28" fill="#fff">P</text>
+</svg>
