@@ -97,7 +97,7 @@
  "src/sections/appliance-cleaning/guides/dryer-not-drying.html": {
   "published": "2026-11-13",
   "modified": "2026-12-21",
-  "hash": "16cd37404e4b9ea144f93bb60c5e03a7"
+  "hash": "ed77bf22450acbd6fad8efa99debc1a5"
  },
  "src/sections/appliance-cleaning/guides/fridge-cleaning.html": {
   "published": "2026-10-30",
@@ -117,7 +117,7 @@
  "src/sections/appliance-cleaning/guides/robot-vacuum.html": {
   "published": "2026-11-13",
   "modified": "2026-12-21",
-  "hash": "cd7c18cbcb9af9e11f725bc556aa0605"
+  "hash": "2c3c1a1e6760303954e39018b95147b1"
  },
  "src/sections/appliance-cleaning/guides/washing-machine-tub.html": {
   "published": "2026-10-30",
@@ -237,7 +237,7 @@
  "src/sections/bugs/guides/flies.html": {
   "published": "2026-11-03",
   "modified": "2026-12-21",
-  "hash": "2da04fa405e24fb8fd940b9c565255be"
+  "hash": "df9b3e920da07d438fb0be3822ca7822"
  },
  "src/sections/bugs/items.json": {
   "published": "2026-11-03",
@@ -342,7 +342,7 @@
  "src/sections/clothes-care/guides/winter-bedding.html": {
   "published": "2026-11-02",
   "modified": "2026-12-21",
-  "hash": "0a1ef3075fda08d15ff532eac29a0f4b"
+  "hash": "0ec71ce2cd12e0badf5f8da7b15ab4ba"
  },
  "src/sections/clothes-care/items.json": {
   "published": "2026-11-02",
@@ -467,7 +467,7 @@
  "src/sections/houseplants/guides/overwatering-signs.html": {
   "published": "2026-10-30",
   "modified": "2026-12-21",
-  "hash": "85b993aa44ab4979e1b24b1be661ed74"
+  "hash": "d082933dbd2dfe42b1dac08e8e8bc9f6"
  },
  "src/sections/houseplants/guides/watering-basics.html": {
   "published": "2026-10-30",
@@ -577,7 +577,7 @@
  "src/sections/meat-cuts/guides/pork-cuts.html": {
   "published": "2026-11-07",
   "modified": "2026-12-21",
-  "hash": "33c58b6ca66a61703c85821e10f00893"
+  "hash": "c68bb7e5ec5199051658573f97e1849e"
  },
  "src/sections/meat-cuts/items.json": {
   "published": "2026-11-07",
@@ -597,7 +597,7 @@
  "src/sections/microwave/guides/reheat-tips.html": {
   "published": "2026-10-30",
   "modified": "2026-12-21",
-  "hash": "e0ac748edd48e9f815801f7c9ee8d0d1"
+  "hash": "f67f5a1fa15d690f6bdef8f58b8a7584"
  },
  "src/sections/microwave/guides/simple-recipes.html": {
   "published": "2026-11-06",
@@ -682,7 +682,7 @@
  "src/sections/organize/guides/basics.html": {
   "published": "2026-11-17",
   "modified": "2026-12-21",
-  "hash": "b119435435670d3bcc2c1a869d3c0263"
+  "hash": "f8e151483d2aa4ba2b4a90b88e5f95a0"
  },
  "src/sections/organize/guides/closet-entrance.html": {
   "published": "2026-11-17",
