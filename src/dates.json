@@ -227,12 +227,12 @@
  "src/sections/bugs/guides/cockroach.html": {
   "published": "2026-11-03",
   "modified": "2026-12-21",
-  "hash": "87ab63cb1e1ad364e1ce51620e911409"
+  "hash": "caa18d4d75925b748a9a5ecafbc87bc1"
  },
  "src/sections/bugs/guides/fall-bugs.html": {
   "published": "2026-11-03",
   "modified": "2026-12-21",
-  "hash": "8caab0a9af67bc2cc932e990108cab30"
+  "hash": "d37d63bd9c9f4c5dd5c753e1c49d4e34"
  },
  "src/sections/bugs/guides/flies.html": {
   "published": "2026-11-03",
@@ -412,12 +412,12 @@
  "src/sections/food-waste/guides/fruit-peels.html": {
   "published": "2026-10-30",
   "modified": "2026-12-21",
-  "hash": "157a002d5870b3d1219271fbf37c8fde"
+  "hash": "36686b526420d3dd15bdcfa703631b03"
  },
  "src/sections/food-waste/guides/odor-flies.html": {
   "published": "2026-10-30",
   "modified": "2026-12-21",
-  "hash": "d399a3ac58ccbeed660529f1917d73e4"
+  "hash": "fba8e20b6858ff66038b7b275889bcbe"
  },
  "src/sections/food-waste/guides/quince.html": {
   "published": "2026-12-18",
@@ -762,7 +762,7 @@
  "src/sections/rice-water/guides/brown-rice.html": {
   "published": "2026-10-30",
   "modified": "2026-12-21",
-  "hash": "b56ceb2640ce81df233d4dc43d502a33"
+  "hash": "728aa4bc8981a32bc9361ce16dbd03f3"
  },
  "src/sections/rice-water/guides/chapssal-rice.html": {
   "published": "2026-11-26",
@@ -812,7 +812,7 @@
  "src/sections/rice-water/guides/soak-times.html": {
   "published": "2026-11-09",
   "modified": "2026-12-21",
-  "hash": "f110f2aef3c18d2e5403e41e02958a82"
+  "hash": "f4b2722a3a1fe58f5213502a79619738"
  },
  "src/sections/rice-water/guides/sotbap.html": {
   "published": "2026-11-09",
@@ -847,7 +847,7 @@
  "src/sections/sauce/guides/storage.html": {
   "published": "2026-11-05",
   "modified": "2026-12-21",
-  "hash": "842a750514ab21322fd4e49620faa8ff"
+  "hash": "ae0fdd8b3472977ce5e9e24db6a9e62b"
  },
  "src/sections/sauce/items.json": {
   "published": "2026-11-05",
@@ -927,7 +927,7 @@
  "src/sections/stains/guides/sofa-mattress.html": {
   "published": "2026-11-04",
   "modified": "2026-12-21",
-  "hash": "a3efc779a387e05ce65d3af8b007254f"
+  "hash": "4dd9da75ca6452b766f13f79268734e1"
  },
  "src/sections/stains/guides/stain-basics.html": {
   "published": "2026-10-30",
@@ -942,7 +942,7 @@
  "src/sections/stains/guides/yellow-sweat-stain.html": {
   "published": "2026-10-30",
   "modified": "2026-12-21",
-  "hash": "30b3017dd6abd32ae38487c6b08bb07e"
+  "hash": "ae1e98eb1210bbd6bb4a8306dc7001d9"
  },
  "src/sections/stains/items.json": {
   "published": "2026-10-30",
