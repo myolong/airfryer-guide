@@ -52,12 +52,12 @@
  "src/sections/airfryer/guides/parchment-paper-safety.html": {
   "published": "2026-10-30",
   "modified": "2026-12-21",
-  "hash": "2a0336fb0f8493476bc65064fffb7cfb"
+  "hash": "b75afb93c92e76bd8c241777b8a971b1"
  },
  "src/sections/airfryer/guides/pork-belly.html": {
   "published": "2026-10-30",
   "modified": "2026-12-21",
-  "hash": "950e2240e987f36645bc08bda919d4ca"
+  "hash": "210478598294e7caa0f8ce050e871d16"
  },
  "src/sections/airfryer/guides/reheat-chicken-pizza.html": {
   "published": "2026-10-30",
@@ -257,7 +257,7 @@
  "src/sections/bulky-waste/guides/confusing-items.html": {
   "published": "2026-10-30",
   "modified": "2026-12-21",
-  "hash": "e8ed1be2b2339f0259ef45f7d271be80"
+  "hash": "eaa289711d00d2aebf80408b4e986b34"
  },
  "src/sections/bulky-waste/guides/free-appliance-pickup.html": {
   "published": "2026-10-30",
@@ -622,7 +622,7 @@
  "src/sections/mold/guides/bathroom-mold.html": {
   "published": "2026-11-06",
   "modified": "2026-12-21",
-  "hash": "afa8c820ce659d2d5bdf28fc3aee6382"
+  "hash": "ccb6488764bf84330a15f956c089a37b"
  },
  "src/sections/mold/guides/limescale.html": {
   "published": "2026-11-06",
@@ -652,7 +652,7 @@
  "src/sections/move-in/guides/after-moving.html": {
   "published": "2026-11-10",
   "modified": "2026-12-21",
-  "hash": "6b3e3966c5c3279e25cbff781aec22f3"
+  "hash": "36b296915dc32508212bda9511c5ebe9"
  },
  "src/sections/move-in/guides/before-moving.html": {
   "published": "2026-11-10",
@@ -662,7 +662,7 @@
  "src/sections/move-in/guides/handover.html": {
   "published": "2026-11-10",
   "modified": "2026-12-21",
-  "hash": "84e58ad92099665aff0f00795d5a473b"
+  "hash": "bc56f2786c28a4c5087d9538ff038292"
  },
  "src/sections/move-in/guides/moving-day.html": {
   "published": "2026-11-10",
@@ -697,7 +697,7 @@
  "src/sections/organize/guides/small-spaces.html": {
   "published": "2026-11-17",
   "modified": "2026-12-21",
-  "hash": "aaf4385bab5143d1a9e12e175e5a1b39"
+  "hash": "66e69b91005d0ea6b210bf259f1a8ffc"
  },
  "src/sections/organize/guides/year-end-cleaning.html": {
   "published": "2026-12-10",
@@ -812,7 +812,7 @@
  "src/sections/rice-water/guides/soak-times.html": {
   "published": "2026-11-09",
   "modified": "2026-12-21",
-  "hash": "64d8ceae93b879eaea9954d76b4a5d22"
+  "hash": "f110f2aef3c18d2e5403e41e02958a82"
  },
  "src/sections/rice-water/guides/sotbap.html": {
   "published": "2026-11-09",
