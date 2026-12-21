@@ -392,7 +392,7 @@
  "src/sections/food-storage/guides/vegetables.html": {
   "published": "2026-11-09",
   "modified": "2026-12-21",
-  "hash": "bf9d3c86dd98798c80d814ed33c88de4"
+  "hash": "fd226fffa104cf6a915d82e7f138ad1f"
  },
  "src/sections/food-storage/items.json": {
   "published": "2026-11-09",
@@ -442,7 +442,7 @@
  "src/sections/holiday-table/guides/prep-schedule.html": {
   "published": "2026-11-13",
   "modified": "2026-12-21",
-  "hash": "8ee19960269d9f819e5624c5ac959be0"
+  "hash": "9ebe8108cb85b2bf6d50c4053b6bd091"
  },
  "src/sections/holiday-table/guides/table-basics.html": {
   "published": "2026-11-13",
@@ -462,7 +462,7 @@
  "src/sections/houseplants/guides/easy-plants.html": {
   "published": "2026-10-30",
   "modified": "2026-12-21",
-  "hash": "0245d995063a830b1f89f4aedf062056"
+  "hash": "82a6ea96229a02a3d0a1500b612739b6"
  },
  "src/sections/houseplants/guides/overwatering-signs.html": {
   "published": "2026-10-30",
@@ -602,7 +602,7 @@
  "src/sections/microwave/guides/simple-recipes.html": {
   "published": "2026-11-06",
   "modified": "2026-12-21",
-  "hash": "642a1cf2326fac4fb7b8fee57e038a9c"
+  "hash": "e0dbf0f17acf5e0af796dcfb7102bf52"
  },
  "src/sections/microwave/guides/watt-conversion.html": {
   "published": "2026-10-30",
@@ -692,7 +692,7 @@
  "src/sections/organize/guides/kitchen.html": {
   "published": "2026-11-17",
   "modified": "2026-12-21",
-  "hash": "d06ca524fe35141f67c3af4639916478"
+  "hash": "08c2a24c13baa18b537d228212464f90"
  },
  "src/sections/organize/guides/small-spaces.html": {
   "published": "2026-11-17",
@@ -912,12 +912,12 @@
  "src/sections/stains/guides/baby-clothes.html": {
   "published": "2026-11-04",
   "modified": "2026-12-21",
-  "hash": "38b6a14e3ff72295f748b4bfcfacf910"
+  "hash": "a209b5680a9fa3052e8faa5e4dd35031"
  },
  "src/sections/stains/guides/kimchi-stain.html": {
   "published": "2026-10-30",
   "modified": "2026-12-21",
-  "hash": "c4ef90f0182e6c240ab209d628e86c4a"
+  "hash": "f9e4d7e09d1aac800cf3707083d19a05"
  },
  "src/sections/stains/guides/oxygen-bleach.html": {
   "published": "2026-10-30",
@@ -997,7 +997,7 @@
  "src/sections/winter-home/guides/heating-check.html": {
   "published": "2026-11-10",
   "modified": "2026-12-21",
-  "hash": "3699167653a7106b852cfc529594e1d5"
+  "hash": "d95032c6ee856716c7f596689a90c1a9"
  },
  "src/sections/winter-home/items.json": {
   "published": "2026-11-07",
