@@ -62,7 +62,7 @@
  "src/sections/airfryer/guides/reheat-chicken-pizza.html": {
   "published": "2026-10-30",
   "modified": "2026-12-21",
-  "hash": "5898c34b27ff05a810d337b59aa55d5a"
+  "hash": "b4335b943f338eec57d7a7169093c392"
  },
  "src/sections/airfryer/guides/sweet-potato.html": {
   "published": "2026-10-30",
@@ -86,8 +86,8 @@
  },
  "src/sections/appliance-cleaning/guides/aircon-filter.html": {
   "published": "2026-10-30",
-  "modified": "2026-12-03",
-  "hash": "4d44be057b61010e4340f14af381fc06"
+  "modified": "2026-12-21",
+  "hash": "8a1824252f0bfb1ef874b6cb89b1dedf"
  },
  "src/sections/appliance-cleaning/guides/dishwasher-smell.html": {
   "published": "2026-11-13",
@@ -151,8 +151,8 @@
  },
  "src/sections/bills/guides/water-leak.html": {
   "published": "2026-11-02",
-  "modified": "2026-12-03",
-  "hash": "a8f27592abf671dbc0693f354adc2610"
+  "modified": "2026-12-21",
+  "hash": "4125ecc6698844254837d9ea3245e18f"
  },
  "src/sections/bills/items.json": {
   "published": "2026-11-02",
@@ -386,8 +386,8 @@
  },
  "src/sections/food-storage/guides/meat-fish.html": {
   "published": "2026-11-09",
-  "modified": "2026-12-03",
-  "hash": "189113bf88d192d22aa80b89237a37c3"
+  "modified": "2026-12-21",
+  "hash": "a2fddf77248468b02a54cd28e0b748e7"
  },
  "src/sections/food-storage/guides/vegetables.html": {
   "published": "2026-11-09",
@@ -446,8 +446,8 @@
  },
  "src/sections/holiday-table/guides/table-basics.html": {
   "published": "2026-11-13",
-  "modified": "2026-12-03",
-  "hash": "edb3e2745ad6d967e57f923879af58fa"
+  "modified": "2026-12-21",
+  "hash": "c3efced77ceb03cc0987ca178fb3d818"
  },
  "src/sections/holiday-table/items.json": {
   "published": "2026-11-13",
@@ -631,8 +631,8 @@
  },
  "src/sections/mold/guides/window-veranda.html": {
   "published": "2026-11-06",
-  "modified": "2026-12-03",
-  "hash": "93ba6b1d67b04046eb7dc270b0fc0b52"
+  "modified": "2026-12-21",
+  "hash": "88809d47e605346463d4fd6856b5dbd9"
  },
  "src/sections/mold/items.json": {
   "published": "2026-11-06",
@@ -686,8 +686,8 @@
  },
  "src/sections/organize/guides/closet-entrance.html": {
   "published": "2026-11-17",
-  "modified": "2026-12-03",
-  "hash": "7a0363bce6d601c4b64314493acfaba3"
+  "modified": "2026-12-21",
+  "hash": "caa6fe6edaa6793b2d9a55dcab8b68f7"
  },
  "src/sections/organize/guides/kitchen.html": {
   "published": "2026-11-17",
@@ -876,8 +876,8 @@
  },
  "src/sections/seasonal/guides/seafood.html": {
   "published": "2026-11-02",
-  "modified": "2026-12-03",
-  "hash": "c876fa28f8ffaaf4d11bab11ed065a07"
+  "modified": "2026-12-21",
+  "hash": "40b5ab8e78cdf7e0ec5fa0fccb7cc262"
  },
  "src/sections/seasonal/guides/spring-produce.html": {
   "published": "2026-10-30",
@@ -991,8 +991,8 @@
  },
  "src/sections/winter-home/guides/freeze.html": {
   "published": "2026-11-07",
-  "modified": "2026-12-17",
-  "hash": "3fa198d9720483d8eb3c32e746f76995"
+  "modified": "2026-12-21",
+  "hash": "1c1c62b8f426bd7529018e6377e4c583"
  },
  "src/sections/winter-home/guides/heating-check.html": {
   "published": "2026-11-10",
