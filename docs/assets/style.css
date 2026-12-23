@@ -248,3 +248,8 @@ main h1{font-family:var(--hand);font-weight:400;font-size:clamp(2.1rem,5.5vw,2.8
 .fig figcaption{margin-top:8px;font-size:13px;color:var(--muted);text-align:center}
 .fig .t{fill:var(--ink)}.fig .m{fill:var(--muted)}.fig .a{fill:var(--accent)}.fig .s{fill:var(--accent-soft)}.fig .p{fill:var(--persim)}.fig .c{fill:var(--card)}
 .fig .ln{stroke:var(--line);fill:none}.fig .la{stroke:var(--accent);fill:none}.fig .lp{stroke:var(--persim);fill:none}.fig .li{stroke:var(--ink);fill:none}
+.tip-box{margin:28px 0;padding:20px 22px;background:var(--card);border:1px dashed var(--accent);border-radius:4px 4px 22px 4px}
+.wrap .tip-box h2{margin:0 0 10px;font-size:28px;display:inline-block;background:linear-gradient(transparent 58%,#ffe66d 58%)}
+.tip-box p{margin:6px 0}
+.tip-actions{display:flex;flex-wrap:wrap;align-items:center;gap:10px 16px;margin-top:12px!important}
+.tip-mail{font-size:13px;color:var(--muted);word-break:break-all}
