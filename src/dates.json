@@ -31,8 +31,8 @@
  },
  "src/sections/airfryer/guides/frozen-dumplings.html": {
   "published": "2026-10-30",
-  "modified": "2026-12-21",
-  "hash": "288aee0a4098e2db92b06625993d1bfa"
+  "modified": "2026-12-23",
+  "hash": "11ae200a433b978f43d1ff966ba08bbd"
  },
  "src/sections/airfryer/guides/frozen-french-fries.html": {
   "published": "2026-10-30",
@@ -761,8 +761,8 @@
  },
  "src/sections/rice-water/guides/brown-rice.html": {
   "published": "2026-10-30",
-  "modified": "2026-12-21",
-  "hash": "728aa4bc8981a32bc9361ce16dbd03f3"
+  "modified": "2026-12-23",
+  "hash": "bcc06b4aa85630ff05e67547c399fe94"
  },
  "src/sections/rice-water/guides/chapssal-rice.html": {
   "published": "2026-11-26",
@@ -786,8 +786,8 @@
  },
  "src/sections/rice-water/guides/mixed-grain-rice.html": {
   "published": "2026-10-30",
-  "modified": "2026-12-21",
-  "hash": "e1f9a68d5fde760be321c76aa5714724"
+  "modified": "2026-12-23",
+  "hash": "b39b01ba97ec497315947d3ed5db9995"
  },
  "src/sections/rice-water/guides/oat-rice.html": {
   "published": "2026-12-18",
@@ -811,8 +811,8 @@
  },
  "src/sections/rice-water/guides/soak-times.html": {
   "published": "2026-11-09",
-  "modified": "2026-12-21",
-  "hash": "f4b2722a3a1fe58f5213502a79619738"
+  "modified": "2026-12-23",
+  "hash": "91a66841e2b0c460afc96deef566e400"
  },
  "src/sections/rice-water/guides/sotbap.html": {
   "published": "2026-11-09",
@@ -831,8 +831,8 @@
  },
  "src/sections/rice-water/section.json": {
   "published": "2026-10-30",
-  "modified": "2026-12-21",
-  "hash": "94c3efc55eff016b19cf8d6b0f757737"
+  "modified": "2026-12-23",
+  "hash": "2ffc65a7a26e223727f8f5bce50fc87e"
  },
  "src/sections/sauce/guides/basics.html": {
   "published": "2026-11-05",
