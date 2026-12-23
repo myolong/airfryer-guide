@@ -272,3 +272,4 @@
 
 - [사이트 소개](https://salimdict.com/about/): 운영 원칙, 검수와 업데이트 방식
 - [문의](https://salimdict.com/contact/)
+- [내 살림 꿀팁 보내기](https://salimdict.com/tips/): 독자 꿀팁을 받는 방법과 싣는 기준

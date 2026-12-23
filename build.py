@@ -13,6 +13,7 @@ import html
 import json
 import re
 import shutil
+from urllib.parse import quote
 from datetime import date
 from pathlib import Path
 
@@ -27,7 +28,7 @@ GOOGLE_VERIFICATION = ""  # 구글 서치 콘솔 HTML 태그의 content 값
 NAVER_VERIFICATION = "b2c61341fb7e3eb907cd3b209bbc58fc0f7cee6e"  # 네이버 서치어드바이저 HTML 태그의 content 값
 DAUM_VERIFICATION = "#DaumWebMasterTool:6892b89c5d12781fac611bab3bcf991a17a4f750f0c6a2658fc4033e5014fa44:LJPampnqaffzNtkuALZiYQ=="  # 다음 웹마스터도구 PIN 코드 (robots.txt 맨 아래에 들어감)
 UPDATED = date.today().isoformat()
-PRIVACY_FROM = "2026-10-30"  # 개인정보처리방침 시행일 (방침을 바꿀 때만 고침)
+PRIVACY_FROM = "2026-12-23"  # 개인정보처리방침 시행일 (방침을 바꿀 때만 고침)
 # ───────────────────────────────────────────────────────────────────────
 
 ROOT = Path(__file__).parent
@@ -486,6 +487,7 @@ def build_home(sections):
 <div class="tile-cols">
 {blocks}
 </div>
+{tip_box()}
 <section class="menu-list guides-list">
   <h2>살림 가이드</h2>
   <ul>
@@ -604,6 +606,33 @@ def answer_box(text):
     return f'<p class="answer"><span class="answer-tag">핵심 답</span> {esc(text)}</p>'
 
 
+TIP_SUBJECT = "[살림 꿀팁] "
+TIP_BODY = """분야(요리·청소·빨래·정리 등):
+
+꿀팁 내용:
+
+해 보니 어땠는지(언제, 어떤 상황에서):
+
+사이트에 실릴 때 쓸 닉네임(안 적으면 '독자'로 표시):
+
+※ 사진을 붙이신다면 직접 찍은 사진만 보내 주세요.
+"""
+
+
+def tip_mailto():
+    """꿀팁 보내기 메일 링크. 제목과 본문 양식을 미리 채워 둔다."""
+    return f"mailto:{CONTACT_EMAIL}?subject={quote(TIP_SUBJECT)}&body={quote(TIP_BODY)}"
+
+
+def tip_box():
+    return f"""<section class="tip-box" id="send-tip">
+  <h2>내 살림 꿀팁 보내기</h2>
+  <p>직접 해 보고 효과를 본 살림 요령이 있나요? 메일로 보내 주시면 읽어 보고, 확인된 꿀팁은 모아서 '독자 꿀팁'으로 소개할게요.</p>
+  <p class="tip-actions"><a class="btn" href="{esc(tip_mailto())}">메일로 꿀팁 보내기</a> <a href="{url('/tips/')}">보내는 법과 싣는 기준</a></p>
+  <p class="tip-mail">메일 앱이 안 열리면 <b>{esc(CONTACT_EMAIL)}</b> 로 보내 주세요.</p>
+</section>"""
+
+
 def org_ld():
     return {
         "@type": "Organization", "@id": SITE_URL + "/#org", "name": SITE_NAME, "url": SITE_URL + "/",
@@ -665,6 +694,7 @@ def build_static_pages(sections):
 <p>{esc(SITE_NAME)}(이하 '사이트')는 이용자의 개인정보를 중요하게 생각하며, 관련 법령을 준수합니다. 이 방침은 {PRIVACY_FROM}부터 적용됩니다.</p>
 <h2>1. 수집하는 개인정보</h2>
 <p>사이트는 회원가입 기능이 없으며, 이용자가 직접 입력하는 개인정보를 수집하지 않습니다. 이메일로 문의하시는 경우 답변을 위해 보내 주신 이메일 주소와 문의 내용만을 이용하며, 답변 완료 후 지체 없이 파기합니다.</p>
+<p>'내 살림 꿀팁 보내기'로 꿀팁을 보내시는 경우 이메일 주소, 꿀팁 내용, 적어 주신 닉네임과 사진을 받습니다. 꿀팁이 사이트에 실릴 때는 닉네임과 꿀팁 내용(사진을 보내신 경우 사진 포함)만 공개되며, 이메일 주소는 공개하지 않습니다. 싣지 않기로 한 꿀팁은 검토가 끝나면 지체 없이 파기하고, 실린 꿀팁은 삭제를 요청하시면 바로 내립니다.</p>
 <h2>2. 자동으로 수집되는 정보</h2>
 <p>사이트 이용 과정에서 접속 기록, 브라우저 종류, 방문 페이지 등의 정보가 웹 서버 또는 분석·광고 도구에 의해 자동으로 생성·수집될 수 있습니다. 이 정보는 개인을 식별하지 않는 통계 목적으로만 이용됩니다.</p>
 <h2>3. 쿠키와 광고</h2>
@@ -676,6 +706,30 @@ def build_static_pages(sections):
 <p>이용자는 언제든지 문의 시 제공한 개인정보의 열람, 정정, 삭제를 요청할 수 있으며, <a href="{url('/contact/')}">문의 페이지</a>의 연락처로 요청하시면 지체 없이 처리합니다.</p>
 <h2>6. 방침의 변경</h2>
 <p>이 방침이 변경되는 경우 사이트에 게시하여 알립니다.</p>
+"""),
+        "/tips/": ("내 살림 꿀팁 보내기", f"{SITE_NAME}에 직접 해 본 살림 꿀팁을 보내는 방법과, 받은 꿀팁을 사이트에 싣는 기준을 안내합니다.", f"""
+<h1>내 살림 꿀팁 보내기</h1>
+<p>{esc(SITE_NAME)}의 표와 가이드는 공식 자료를 기준으로 만들지만, 살림을 오래 한 분들이 몸으로 익힌 요령은 공식 자료에 잘 나오지 않습니다. 그런 꿀팁을 메일로 받아, 확인을 거쳐 '독자 꿀팁'으로 모아 소개하려고 합니다.</p>
+<p><a class="btn" href="{esc(tip_mailto())}">메일로 꿀팁 보내기</a></p>
+<p>메일 앱이 열리지 않으면 <b>{esc(CONTACT_EMAIL)}</b> 로 제목에 [살림 꿀팁]을 붙여 보내 주세요.</p>
+<h2>이렇게 적어 주세요</h2>
+<ul>
+  <li>분야: 요리, 청소, 빨래, 정리, 보관, 분리배출 등</li>
+  <li>꿀팁 내용: 무엇을, 어떻게 하는지 순서대로</li>
+  <li>해 보니 어땠는지: 어떤 상황에서 써 봤고, 무엇이 달라졌는지</li>
+  <li>닉네임: 사이트에 실릴 때 쓸 이름. 적지 않으면 '독자'로 표시합니다.</li>
+</ul>
+<p>사진이 있으면 이해가 훨씬 쉽습니다. 다만 직접 찍은 사진만 보내 주세요. 다른 사이트나 SNS에서 가져온 사진은 실을 수 없습니다.</p>
+<h2>싣는 기준</h2>
+<ul>
+  <li>집에서 따라 할 수 있고, 다른 분이 해 봐도 같은 결과가 나올 만한 것</li>
+  <li>안전한 것: 세제를 섞거나 불·전기를 위험하게 쓰는 방법, 음식을 덜 익히는 방법은 싣지 않습니다.</li>
+  <li>특정 상품이나 가게를 홍보하는 내용은 싣지 않습니다.</li>
+  <li>공식 안내와 다른 내용이라면 공식 기준을 함께 적거나 싣지 않을 수 있습니다.</li>
+</ul>
+<p>읽기 쉽게 문장을 조금 다듬을 수 있고, 모든 꿀팁이 실리지는 않습니다. 꿀팁이 어느 정도 모이면 '독자 꿀팁' 메뉴를 따로 열 예정입니다.</p>
+<h2>개인정보</h2>
+<p>보내 주신 이메일 주소는 사이트에 공개하지 않고, 꿀팁 확인과 답장에만 씁니다. 실린 꿀팁을 내리고 싶으시면 같은 메일로 알려 주세요. 자세한 내용은 <a href="{url('/privacy/')}">개인정보처리방침</a>에 있습니다.</p>
 """),
         "/contact/": ("문의", f"{SITE_NAME}에 오류 제보, 항목 추가 요청, 기타 문의를 보내는 방법을 안내합니다.", f"""
 <h1>문의</h1>
@@ -689,6 +743,7 @@ def build_static_pages(sections):
 <p>확인된 오류는 바로 고치고, 페이지의 수정 날짜를 바꿔 반영 여부를 알 수 있게 합니다.</p>
 <h2>이런 문의는 답변이 어려워요</h2>
 <p>특정 상품 추천, 광고·제휴 제안에 대한 개별 답변은 하지 않을 수 있습니다.</p>
+<p>직접 해 본 살림 요령을 나누고 싶으시면 <a href="{url('/tips/')}">내 살림 꿀팁 보내기</a>를 이용해 주세요.</p>
 {contact_line}
 <p>문의 시 받은 이메일 주소는 답변에만 사용하며, 자세한 내용은 <a href="{url('/privacy/')}">개인정보처리방침</a>을 참고해 주세요.</p>
 """),
@@ -731,13 +786,13 @@ def llms_txt(sections):
         for g in s["guides"]:
             out.append(f"- [{g['title']}]({SITE_URL}{g['path']}): {g.get('answer') or g['description']}")
         out.append("")
-    out += ["## 사이트 정보", "", f"- [사이트 소개]({SITE_URL}/about/): 운영 원칙, 검수와 업데이트 방식", f"- [문의]({SITE_URL}/contact/)", ""]
+    out += ["## 사이트 정보", "", f"- [사이트 소개]({SITE_URL}/about/): 운영 원칙, 검수와 업데이트 방식", f"- [문의]({SITE_URL}/contact/)", f"- [내 살림 꿀팁 보내기]({SITE_URL}/tips/): 독자 꿀팁을 받는 방법과 싣는 기준", ""]
     return "\n".join(out)
 
 
 def build_meta_files(sections):
     guides = [g for s in sections for g in s["guides"]]
-    paths = ["/"] + [s["path"] for s in sections] + [g["path"] for g in guides] + ["/about/", "/privacy/", "/contact/"]
+    paths = ["/"] + [s["path"] for s in sections] + [g["path"] for g in guides] + ["/about/", "/privacy/", "/contact/", "/tips/"]
     entries = "\n".join(f"  <url><loc>{SITE_URL}{p}</loc><lastmod>{LASTMOD.get(p, max(LASTMOD.values(), default=UPDATED))}</lastmod></url>" for p in paths)
     (OUT / "sitemap.xml").write_text(
         f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n{entries}\n</urlset>\n',
