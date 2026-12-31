@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://salimdict.com/</loc><lastmod>2026-12-28</lastmod></url>
-  <url><loc>https://salimdict.com/airfryer/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://salimdict.com/</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://salimdict.com/airfryer/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://salimdict.com/microwave/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://salimdict.com/rice-water/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://salimdict.com/boil-times/</loc><lastmod>2026-12-28</lastmod></url>
@@ -36,7 +36,7 @@
   <url><loc>https://salimdict.com/airfryer/frozen-french-fries/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://salimdict.com/airfryer/frozen-dumplings/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://salimdict.com/airfryer/pork-belly/</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://salimdict.com/airfryer/whole-chicken/</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://salimdict.com/airfryer/whole-chicken/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://salimdict.com/airfryer/chicken-wings/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://salimdict.com/airfryer/sweet-potato/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://salimdict.com/airfryer/baked-eggs/</loc><lastmod>2026-12-21</lastmod></url>
@@ -173,8 +173,8 @@
   <url><loc>https://salimdict.com/clog/toilet-clog/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://salimdict.com/clog/washbasin-clog/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://salimdict.com/clog/drain-smell/</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://salimdict.com/about/</loc><lastmod>2026-12-28</lastmod></url>
-  <url><loc>https://salimdict.com/privacy/</loc><lastmod>2026-12-28</lastmod></url>
-  <url><loc>https://salimdict.com/contact/</loc><lastmod>2026-12-28</lastmod></url>
-  <url><loc>https://salimdict.com/tips/</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://salimdict.com/about/</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://salimdict.com/privacy/</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://salimdict.com/contact/</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://salimdict.com/tips/</loc><lastmod>2026-12-31</lastmod></url>
 </urlset>
